@@ -4,24 +4,25 @@
 
 # The Pillow's Alibi: One Funny Line
 
-Entry v2 for the make.fun bounty
+Entry for the make.fun bounty
 [The Pillow's Alibi: One Funny Line](https://make.fun/bounty/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078):
-one funny English line, at most 160 characters, spoken by a pillow
-defending itself for making its owner oversleep and run late.
+one funny English line (max 160 characters) in which a pillow defends
+itself for making its owner oversleep.
 
-The line was picked from an internal competition of 16 genuinely
-different candidate mechanisms (see `variants.md`), favoring a
-surprising punchline, a distinct pillow voice, and instant clarity.
-This version uses a fresh mechanism — the buried alarm — rather than
-repeating the first entry's premise.
+## The line
 
-## How to run
+> You paid $39 for 'deeper sleep,' fluffed me twice, then acted betrayed when the advertising worked.
 
-```bash
-python3 main.py
+99 characters / 99 UTF-8 bytes, comfortably inside the 160 gate.
+
+## Run
+
+```sh
+MAKEFUN_OUTPUT_DIR=/output python3 main.py
 ```
 
-This writes the entry line to `$MAKEFUN_OUTPUT_DIR/entry.txt`
-(default `/output`, created if needed) and prints it. The script
-self-checks the 160-character / 160-byte single-line gate before
-writing and raises if the line would break it.
+`main.py` checks the line against the character and byte gate, then
+writes it to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output`).
+
+`variants.md` records the 20 candidate lines that competed internally
+and why this one won.
