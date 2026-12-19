@@ -4,25 +4,22 @@
 
 # The Pillow's Alibi: One Funny Line
 
-Entry for the make.fun bounty
-[The Pillow's Alibi: One Funny Line](https://make.fun/bounty/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078):
-one funny English line (max 160 characters) in which a pillow defends
-itself for making its owner oversleep.
+Entry for the make.fun bounty "The Pillow's Alibi: One Funny Line": a single funny English line (≤160 characters) in which a pillow defends itself against the charge of making its owner oversleep.
 
 ## The line
 
-> I'm memory foam. I remember 'just one more episode' at 1:47 a.m. Should I testify?
+> I'm 90% feathers. You're 100% the voice that said '5 more minutes' at 7:00, 7:09, and 7:18.
 
-82 characters / 82 UTF-8 bytes, comfortably inside the 160 gate.
+91 characters / 91 UTF-8 bytes (gate: 160, safety margin: 5).
 
 ## Run
 
 ```sh
-MAKEFUN_OUTPUT_DIR=/output python3 main.py
+python3 main.py
 ```
 
-`main.py` checks the line against the character and byte gate, then
-writes it to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output`).
+The program checks the line against the character/byte gate, writes it (plus a trailing newline) to `entry.txt` in the directory named by `MAKEFUN_OUTPUT_DIR` (default `/output`), and prints the line with its character and byte counts.
 
-`variants.md` records the 18 candidate lines that competed internally
-and why this one won.
+## Bounty
+
+https://make.fun/bounty/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078
