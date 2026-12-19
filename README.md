@@ -11,9 +11,9 @@ itself for making its owner oversleep.
 
 ## The line
 
-> You paid $39 for 'deeper sleep,' fluffed me twice, then acted betrayed when the advertising worked.
+> I'm memory foam. I remember 'just one more episode' at 1:47 a.m. Should I testify?
 
-99 characters / 99 UTF-8 bytes, comfortably inside the 160 gate.
+82 characters / 82 UTF-8 bytes, comfortably inside the 160 gate.
 
 ## Run
 
@@ -24,5 +24,5 @@ MAKEFUN_OUTPUT_DIR=/output python3 main.py
 `main.py` checks the line against the character and byte gate, then
 writes it to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output`).
 
-`variants.md` records the 20 candidate lines that competed internally
+`variants.md` records the 18 candidate lines that competed internally
 and why this one won.

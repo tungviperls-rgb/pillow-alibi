@@ -1,4 +1,4 @@
-"""The Pillow's Alibi: One Funny Line — make.fun entry v3.
+"""The Pillow's Alibi: One Funny Line — make.fun entry v4.
 
 Writes the winning one-line alibi to ``entry.txt`` inside the directory
 named by the ``MAKEFUN_OUTPUT_DIR`` environment variable (default
@@ -11,20 +11,22 @@ import sys
 from pathlib import Path
 
 ENTRY = (
-    "You paid $39 for 'deeper sleep,' fluffed me twice, "
-    "then acted betrayed when the advertising worked."
+    "I'm memory foam. I remember 'just one more episode' "
+    "at 1:47 a.m. Should I testify?"
 )
 MAX_CHARS = 160
-SAFETY_MARGIN = 5  # keep clear of the gate in both characters and bytes
+SAFETY_MARGIN = 5  # stay clear of the gate in both characters and bytes
 
 
 def check_gate(line: str) -> str | None:
-    """Return an error message if the line is too close to the gate.
+    """Return an error if the line is not a safe single line.
 
-    Both character count and UTF-8 byte count are checked, since a
-    character like an em dash costs 3 bytes and a gate may count
-    either unit.
+    Both character count and UTF-8 byte count are checked with a
+    safety margin, since a gate may count either unit and multi-byte
+    punctuation (an em dash costs 3 bytes) can split the two counts.
     """
+    if not line or line != line.strip() or "\n" in line or "\r" in line:
+        return "entry must be one non-empty line with no outer whitespace"
     chars = len(line)
     byte_count = len(line.encode("utf-8"))
     limit = MAX_CHARS - SAFETY_MARGIN
